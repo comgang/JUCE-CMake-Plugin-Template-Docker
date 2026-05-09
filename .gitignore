@@ -1,0 +1,17 @@
+# Build output
+build/
+
+# CLion
+.idea/
+
+# CMake generated
+cmake-build-*/
+
+# macOS
+.DS_Store
+
+# Linux
+*.swp
+
+# VST artifacts
+*.vst3

@@ -1,0 +1,41 @@
+{
+  "version": 7,
+
+  "configurePresets": [
+    {
+      "name": "debug",
+      "displayName": "Debug build (host)",
+      "description": "Debug build on host",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "WMON_COPY_PLUGIN_AFTER_BUILD": "FALSE"
+      }
+    },
+
+    {
+      "name": "release",
+      "displayName": "Release build (host)",
+      "description": "Release build on host",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "WMON_COPY_PLUGIN_AFTER_BUILD": "FALSE"
+      }
+    }
+  ],
+
+  "buildPresets": [
+    {
+      "name": "debug",
+      "configurePreset": "debug"
+    },
+
+    {
+      "name": "release",
+      "configurePreset": "release"
+    }
+  ]
+}
